@@ -17,7 +17,7 @@ A simple yet powerful web app built with **Streamlit** that lets you upload, exp
 ---
 
 ## 🧩 Project Structure
-
+```
 csv_explorer/
 ├── app.py # Main Streamlit app
 ├── run.sh # Helper script to launch app
@@ -26,7 +26,7 @@ csv_explorer/
 ├── .streamlit/
 │ └── config.toml # UI theme settings
 └── .gitignore
-
+```
 ---
 
 ## ⚙️ Installation & Setup
